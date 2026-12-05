@@ -112,7 +112,7 @@ python3 remarkable-print-pdfs/scripts/build_pdfs.py "reMarkable Exports" "PDFs" 
 
 The `remarkable-print-pdfs` folder is also a skill for [Claude](https://claude.ai). With the skill added, you can ask Claude to "print my reMarkable notebooks." Claude asks you about scale, page breaks, blank space and where to save the PDFs. Then it runs the tool and checks the output.
 
-To add it, zip the `remarkable-print-pdfs` folder and upload the zip file in Claude's skill settings. Your organization's settings control whether you can add skills.
+To add it, download `remarkable-print-pdfs.skill` from the [latest release](https://github.com/jdg0928/p-remarkable-print-pdfs/releases/latest) and upload it in Claude's skill settings. Your organization's settings control whether you can add skills.
 
 ## Limits
 
