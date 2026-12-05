@@ -40,9 +40,16 @@ On a reMarkable with infinite scroll on, one page can be many screens tall. If y
 
 ## Export your notebooks from reMarkable
 
-1. Export each notebook as **SVG** from the reMarkable desktop app or the reMarkable website. The export makes one SVG file for each page, named like `My Notebook - page 1.svg`.
-2. Put each notebook's SVG files in their own folder, named for the notebook.
-3. Put all the notebook folders in one parent folder.
+Do these steps in the reMarkable desktop app. Repeat them for each notebook, and use the same parent folder each time.
+
+1. Select the notebook.
+2. Click **Export**.
+3. Choose **SVG**.
+4. Click **Export**.
+5. Go to the parent folder for your exports (e.g., `Downloads/reMarkable Exports`).
+6. Click **Place folder here**.
+
+The app makes a folder named for the notebook, with one SVG file for each page:
 
 ```
 reMarkable Exports/
